@@ -50,6 +50,11 @@ I am also interested in technical training, coding mentorship, and the responsib
 **Manar Al-Elm Private Schools — Dekernes, Egypt**  
 2011 – 2020
 
+- Maintained and provided technical support for computer equipment and interactive smart boards.
+- Trained teachers to use interactive boards and the **ActivInspire** software.
+- Supported examination control-room activities and grade recording for the preparatory stage.
+- Managed the **Manahil Al-Maarefa Hall** (قاعة مناهل المعرفة).
+
 ### Government E-Tendering & Procurement Coordinator
 **Khayrat Muscat Trading Company — Oman**  
 2021 – 2023
