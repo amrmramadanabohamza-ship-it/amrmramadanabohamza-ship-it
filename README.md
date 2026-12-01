@@ -46,6 +46,10 @@ I am also interested in technical training, coding mentorship, and the responsib
 - Support the integration of technology into educational and administrative activities.
 - Explore emerging technologies and AI-enabled approaches for learning, training, and operational improvement.
 
+### Technology Development Department
+**Manar Al-Elm Private Schools — Dekernes, Egypt**  
+2011 – 2020
+
 ### Government E-Tendering & Procurement Coordinator
 **Khayrat Muscat Trading Company — Oman**  
 2021 – 2023
