@@ -1,5 +1,11 @@
 <div align="center">
 
+<img src="profile-banner.jpg" alt="Amr Mohamed Ramadan - Profile Banner" width="100%" />
+
+</div>
+
+<div align="center">
+
 # AMR MOHAMED RAMADAN
 
 ### IT Office Manager | Digital Solutions | Educational Technology
