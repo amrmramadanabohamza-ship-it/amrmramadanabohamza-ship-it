@@ -1,18 +1,17 @@
 <div align="center">
 
-<img src="profile-banner.jpg" alt="Amr Mohamed Ramadan - Profile Banner" width="100%" />
+<img src="profile-banner.jpg" alt="Amr Ramadan — Professional Profile Banner" width="100%" />
 
-</div>
+# Amr Ramadan
 
-<div align="center">
+### IT & Digital Learning Manager
 
-# AMR MOHAMED RAMADAN
+**IT Manager • Digital Trainer • Coding Mentor**
 
-### IT Office Manager | Digital Solutions | Educational Technology
+IT Management & Operations | Digital Transformation | Digital Learning | Emerging Technologies
 
-**Building technology-driven solutions for education and business.**
-
-[![GitHub](https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github)](https://github.com/amrmramadanabohamza-ship-it)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/amr-mramadan-662524450)
+[![GitHub](https://img.shields.io/badge/GitHub-Portfolio-181717?style=for-the-badge&logo=github)](https://github.com/amrmramadanabohamza-ship-it/amr-ramadan-profile)
 
 </div>
 
@@ -20,93 +19,101 @@
 
 ## About Me
 
-I am an IT professional focused on **IT management, digital solutions, digital transformation, and educational technology**.
+IT & Digital Learning Manager with a Bachelor's degree in Management Information Systems (MIS) from Delta University for Science and Technology.
 
-I currently work as an **IT Office Manager at Future Academy for Science and Technology in Mansoura, Egypt**. My professional interests include improving technology operations, supporting digital services, and using technology to create more effective educational and business workflows.
+I work across IT management, technology operations, digital services, and digital transformation in an educational environment. My focus includes supporting IT environments and infrastructure, improving operational workflows, and exploring practical ways to integrate technology into organizational and learning processes.
 
-I am particularly interested in practical applications of **artificial intelligence and workflow automation**.
+I am also interested in technical training, coding mentorship, and the responsible use of emerging technologies to create practical value.
 
 ### نبذة بالعربية
 
-أعمل في مجال إدارة تكنولوجيا المعلومات والحلول الرقمية، مع اهتمام بالتحول الرقمي وتكنولوجيا التعليم وتوظيف الذكاء الاصطناعي والأتمتة في تطوير بيئات العمل والمؤسسات التعليمية.
+مدير تكنولوجيا المعلومات والتعلم الرقمي، حاصل على بكالوريوس نظم المعلومات الإدارية من جامعة الدلتا للعلوم والتكنولوجيا. أعمل في إدارة العمليات التقنية والخدمات الرقمية داخل بيئة تعليمية، مع التركيز على دعم الأنظمة والبنية التحتية، وتحسين الإجراءات، والمساهمة في مبادرات التحول الرقمي والتعلم الإلكتروني.
 
-أؤمن بأن التكنولوجيا وسيلة لتحسين الأداء والخدمات، وتوسيع فرص التعلم، وتحويل الأفكار إلى حلول عملية ذات أثر.
+كما أهتم بالتدريب التقني والإرشاد البرمجي واستكشاف الاستخدامات العملية للذكاء الاصطناعي والتقنيات الناشئة.
 
 ---
 
-## Professional Focus
+## Professional Experience
+
+### IT Manager
+**Future Academy for Science and Technology — Mansoura, Egypt**  
+2024 – Present
+
+- Manage day-to-day IT operations and technology services in an educational institution.
+- Coordinate technology resources, systems, and operational support.
+- Support IT infrastructure, service continuity, and technology environments.
+- Contribute to improving technical procedures and institutional digital workflows.
+- Support the integration of technology into educational and administrative activities.
+- Explore emerging technologies and AI-enabled approaches for learning, training, and operational improvement.
+
+### Government E-Tendering & Procurement Coordinator
+**Khayrat Muscat Trading Company — Oman**  
+2021 – 2023
+
+- Worked with Oman’s government tendering and procurement platform, Esnad.
+- Monitored public tender announcements, requirements, and submission deadlines.
+- Prepared and submitted required electronic tender documents.
+- Followed tender status and award announcements.
+- Coordinated procedural and technical follow-up during work execution stages.
+
+---
+
+## Areas of Professional Focus
 
 - IT Management & Operations
+- IT Infrastructure & Systems Support
 - Digital Transformation
-- Educational Technology (EdTech)
-- Digital Solutions
-- AI Applications & Workflow Automation
-- Technology Support & Systems Administration
-- Digital Marketing Technology
+- Technology Management
+- Digital Learning Solutions
+- Educational Technology
+- Systems Administration
+- Technology Integration
+- Business Process Improvement
+- Technical Training & Coding Mentorship
+
+## Technology Interests & Learning
+
+The following are areas of ongoing learning and professional interest, not a claim of advanced or production-level expertise in every technology:
+
+- Artificial Intelligence, Machine Learning & Generative AI
+- AI Agents & Microsoft Foundry
+- AI-Assisted Software Development
+- Cloud Computing
+- Cybersecurity
+- DevOps & Automation
+- IBM Z and Enterprise Systems Modernization
 
 ---
 
-## Projects & Initiatives
+## Credentials & Highlights
 
-### H&A Smart Assistant
-An initiative exploring an AI-powered assistant for organizing agency workflows and connecting digital tools and services.  
-**Status:** Exploration and planning.
+- **Microsoft Applied Skills:** Get started developing agents in Microsoft Foundry — issued November 15, 2026.
+- **Canva Design School:** AI Essentials 2026 — Certificate of Completion.
+- **Canva Design School:** AI in the Classroom — Certificate of Completion.
+- **Microsoft Imagine Cup 2009:** Finalist.
+- **University Hackathon:** Participant.
 
-### Educational Technology
-Creating educational resources, practical digital guides, and technology-enabled learning workflows, with an interest in platforms such as Google Classroom and Moodle.
-
-### AI in Education & Marketing
-Exploring practical ways to apply AI to educational processes, content workflows, and digital marketing activities.
-
-### IT Operations & Digital Solutions
-Developing practical approaches to technology operations and digital services that support institutional needs and day-to-day workflows.
+*Microsoft Innovative Educator (MIE) is not listed as a verified credential here until the original certificate or badge confirms its exact designation and format.*
 
 ---
 
-## Tools & Platforms
+## Selected Initiatives & Portfolio
 
-**Education & Productivity**
+This profile links to a separate portfolio repository where practical projects, experiments, technical documentation, and learning resources will be organized. Items will be labeled clearly by status; planned work will not be presented as completed work.
 
-[![Google Workspace](https://img.shields.io/badge/Google%20Workspace-4285F4?style=flat-square&logo=googleworkspace&logoColor=white)](https://workspace.google.com/)
-[![Google Classroom](https://img.shields.io/badge/Google%20Classroom-0F9D58?style=flat-square&logo=googleclassroom&logoColor=white)](https://classroom.google.com/)
-[![Moodle](https://img.shields.io/badge/Moodle-F98012?style=flat-square&logo=moodle&logoColor=white)](https://moodle.org/)
-[![Microsoft 365](https://img.shields.io/badge/Microsoft%20365-D83B01?style=flat-square&logo=microsoftoffice&logoColor=white)](https://www.microsoft.com/microsoft-365)
-
-**Digital & Creative Platforms**
-
-[![Canva](https://img.shields.io/badge/Canva-00C4CC?style=flat-square&logo=canva&logoColor=white)](https://www.canva.com/)
-[![Meta Business Suite](https://img.shields.io/badge/Meta%20Business%20Suite-0866FF?style=flat-square&logo=meta&logoColor=white)](https://business.facebook.com/)
-[![Google Sheets](https://img.shields.io/badge/Google%20Sheets-34A853?style=flat-square&logo=googlesheets&logoColor=white)](https://sheets.google.com/)
-
-**Technology & Collaboration**
-
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/)
-[![OpenAI](https://img.shields.io/badge/AI%20Tools-412991?style=flat-square&logo=openai&logoColor=white)](https://openai.com/)
-
----
-
-## Current Interests
-
-- Artificial Intelligence in Education
-- Digital Transformation in Educational Institutions
-- AI-Powered Business Workflows
-- Learning Management Systems (LMS)
-- Practical Technology Solutions for Organizations
+[**Explore the project portfolio →**](https://github.com/amrmramadanabohamza-ship-it/amr-ramadan-profile)
 
 ---
 
 ## Let's Connect
 
-I welcome opportunities to connect with professionals, educational institutions, and technology communities interested in digital transformation, educational innovation, and practical technology solutions.
-
-**GitHub:** [@amrmramadanabohamza-ship-it](https://github.com/amrmramadanabohamza-ship-it)
-
----
+- **LinkedIn:** [linkedin.com/in/amr-mramadan-662524450](https://www.linkedin.com/in/amr-mramadan-662524450)
+- **GitHub Portfolio:** [amr-ramadan-profile](https://github.com/amrmramadanabohamza-ship-it/amr-ramadan-profile)
 
 <div align="center">
 
-**Technology with Purpose. Innovation with Impact.**
+**Continuous Learning. Practical Innovation. Meaningful Digital Impact.**
 
-*Learning | Building | Improving*
+*IT Manager • Digital Trainer • Coding Mentor*
 
 </div>
